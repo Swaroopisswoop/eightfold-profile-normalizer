@@ -1,0 +1,10 @@
+# Field normalizers (normalizers.py)
+phonenumbers
+pycountry
+
+# Resume parsing (extractors/resume.py)
+pdfminer.six
+python-docx
+
+# Tests
+pytest

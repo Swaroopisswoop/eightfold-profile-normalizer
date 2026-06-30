@@ -1,0 +1,430 @@
+[
+  {
+    "candidate_id": "ATS-001",
+    "full_name": "Priya Sharma",
+    "emails": [
+      "priya.sharma@example.com"
+    ],
+    "phones": [
+      "+919876543210"
+    ],
+    "location": {
+      "city": "Bangalore",
+      "region": "Karnataka",
+      "country": "IN"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/priya-sharma",
+      "github": "https://github.com/priyasharma",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Senior Software Engineer | Python & Cloud",
+    "years_experience": 8.8,
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 0.95,
+        "sources": [
+          "ats_json:ATS-001",
+          "resume:resume_sample.txt"
+        ]
+      },
+      {
+        "name": "AWS",
+        "confidence": 0.95,
+        "sources": [
+          "ats_json:ATS-001",
+          "resume:resume_sample.txt"
+        ]
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.95,
+        "sources": [
+          "ats_json:ATS-001",
+          "resume:resume_sample.txt"
+        ]
+      },
+      {
+        "name": "PostgreSQL",
+        "confidence": 0.95,
+        "sources": [
+          "ats_json:ATS-001",
+          "resume:resume_sample.txt"
+        ]
+      },
+      {
+        "name": "FastAPI",
+        "confidence": 0.95,
+        "sources": [
+          "ats_json:ATS-001",
+          "resume:resume_sample.txt"
+        ]
+      },
+      {
+        "name": "Kubernetes",
+        "confidence": 0.95,
+        "sources": [
+          "ats_json:ATS-001",
+          "resume:resume_sample.txt"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Infosys Ltd",
+        "title": "Senior Software Engineer",
+        "start": "2020-03",
+        "end": "present",
+        "summary": "Led backend services migration to microservices on AWS."
+      },
+      {
+        "company": "Wipro Technologies",
+        "title": "Software Engineer",
+        "start": "2017-07",
+        "end": "2020-02",
+        "summary": "Developed REST APIs and maintained CI/CD pipelines."
+      }
+    ],
+    "education": [
+      {
+        "institution": "Indian Institute of Technology Bombay",
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "end_year": 2017
+      }
+    ],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_json:ATS-001",
+        "method": "structured_field"
+      },
+      {
+        "field": "headline",
+        "source": "ats_json:ATS-001",
+        "method": "structured_field"
+      },
+      {
+        "field": "location.city",
+        "source": "ats_json:ATS-001",
+        "method": "structured_field"
+      },
+      {
+        "field": "location.region",
+        "source": "ats_json:ATS-001",
+        "method": "structured_field"
+      },
+      {
+        "field": "location.country",
+        "source": "ats_json:ATS-001",
+        "method": "structured_field"
+      },
+      {
+        "field": "links.linkedin",
+        "source": "ats_json:ATS-001",
+        "method": "structured_field"
+      },
+      {
+        "field": "links.github",
+        "source": "ats_json:ATS-001",
+        "method": "structured_field"
+      },
+      {
+        "field": "emails",
+        "source": "ats_json:ATS-001",
+        "method": "structured_field"
+      },
+      {
+        "field": "phones",
+        "source": "ats_json:ATS-001",
+        "method": "structured_field"
+      },
+      {
+        "field": "experience",
+        "source": "ats_json:ATS-001",
+        "method": "structured_field"
+      },
+      {
+        "field": "education",
+        "source": "ats_json:ATS-001",
+        "method": "structured_field"
+      },
+      {
+        "field": "skills",
+        "source": "ats_json:ATS-001",
+        "method": "structured_field"
+      },
+      {
+        "field": "skills",
+        "source": "resume:resume_sample.txt",
+        "method": "section_match"
+      }
+    ],
+    "overall_confidence": 0.965
+  },
+  {
+    "candidate_id": "ATS-002",
+    "full_name": "Marcus Johnson",
+    "emails": [
+      "m.johnson@techcorp.io"
+    ],
+    "phones": [
+      "+14155550198"
+    ],
+    "location": {
+      "city": "San Francisco",
+      "region": "California",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/marcusjohnson",
+      "github": "https://github.com/mjohnson-ds",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Data Scientist | ML & NLP",
+    "years_experience": 7.3,
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 0.85,
+        "sources": [
+          "ats_json:ATS-002"
+        ]
+      },
+      {
+        "name": "Machine Learning",
+        "confidence": 0.85,
+        "sources": [
+          "ats_json:ATS-002"
+        ]
+      },
+      {
+        "name": "SQL",
+        "confidence": 0.85,
+        "sources": [
+          "ats_json:ATS-002"
+        ]
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.85,
+        "sources": [
+          "ats_json:ATS-002"
+        ]
+      },
+      {
+        "name": "AWS",
+        "confidence": 0.85,
+        "sources": [
+          "ats_json:ATS-002"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "DataStream Inc",
+        "title": "Senior Data Scientist",
+        "start": "2021-09",
+        "end": "present",
+        "summary": "Built NLP pipelines for contract analysis serving 200+ enterprise clients."
+      },
+      {
+        "company": "AnalyticsHub",
+        "title": "Data Analyst",
+        "start": "2019-01",
+        "end": "2021-08",
+        "summary": "Created dashboards and automated reporting for sales forecasting."
+      }
+    ],
+    "education": [
+      {
+        "institution": "University of California, Berkeley",
+        "degree": "M.S.",
+        "field": "Statistics",
+        "end_year": 2018
+      },
+      {
+        "institution": "University of Michigan",
+        "degree": "B.S.",
+        "field": "Mathematics",
+        "end_year": 2016
+      }
+    ],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_json:ATS-002",
+        "method": "structured_field"
+      },
+      {
+        "field": "headline",
+        "source": "ats_json:ATS-002",
+        "method": "structured_field"
+      },
+      {
+        "field": "location.city",
+        "source": "ats_json:ATS-002",
+        "method": "structured_field"
+      },
+      {
+        "field": "location.region",
+        "source": "ats_json:ATS-002",
+        "method": "structured_field"
+      },
+      {
+        "field": "location.country",
+        "source": "ats_json:ATS-002",
+        "method": "structured_field"
+      },
+      {
+        "field": "links.linkedin",
+        "source": "ats_json:ATS-002",
+        "method": "structured_field"
+      },
+      {
+        "field": "links.github",
+        "source": "ats_json:ATS-002",
+        "method": "structured_field"
+      },
+      {
+        "field": "emails",
+        "source": "ats_json:ATS-002",
+        "method": "structured_field"
+      },
+      {
+        "field": "phones",
+        "source": "ats_json:ATS-002",
+        "method": "structured_field"
+      },
+      {
+        "field": "experience",
+        "source": "ats_json:ATS-002",
+        "method": "structured_field"
+      },
+      {
+        "field": "education",
+        "source": "ats_json:ATS-002",
+        "method": "structured_field"
+      },
+      {
+        "field": "skills",
+        "source": "ats_json:ATS-002",
+        "method": "structured_field"
+      }
+    ],
+    "overall_confidence": 0.895
+  },
+  {
+    "candidate_id": "ATS-003",
+    "full_name": "Jordan Lee",
+    "emails": [
+      "jordan.lee@devmail.net"
+    ],
+    "phones": null,
+    "location": {
+      "city": "Austin",
+      "region": "TX",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "years_experience": 6.9,
+    "skills": [
+      {
+        "name": "React",
+        "confidence": 0.85,
+        "sources": [
+          "ats_json:ATS-003"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "confidence": 0.85,
+        "sources": [
+          "ats_json:ATS-003"
+        ]
+      },
+      {
+        "name": "Node.js",
+        "confidence": 0.85,
+        "sources": [
+          "ats_json:ATS-003"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "StartupXYZ",
+        "title": "Frontend Engineer",
+        "start": "2021-05",
+        "end": "present",
+        "summary": "Built React component library used across 4 product lines."
+      },
+      {
+        "company": "Freelance",
+        "title": "Web Developer",
+        "start": "2019-06",
+        "end": "2021-04",
+        "summary": null
+      }
+    ],
+    "education": [
+      {
+        "institution": "UT Austin",
+        "degree": "B.S.",
+        "field": "Information Systems",
+        "end_year": 2019
+      }
+    ],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_json:ATS-003",
+        "method": "structured_field"
+      },
+      {
+        "field": "location.city",
+        "source": "ats_json:ATS-003",
+        "method": "structured_field"
+      },
+      {
+        "field": "location.region",
+        "source": "ats_json:ATS-003",
+        "method": "structured_field"
+      },
+      {
+        "field": "location.country",
+        "source": "ats_json:ATS-003",
+        "method": "structured_field"
+      },
+      {
+        "field": "emails",
+        "source": "ats_json:ATS-003",
+        "method": "structured_field"
+      },
+      {
+        "field": "experience",
+        "source": "ats_json:ATS-003",
+        "method": "structured_field"
+      },
+      {
+        "field": "education",
+        "source": "ats_json:ATS-003",
+        "method": "structured_field"
+      },
+      {
+        "field": "skills",
+        "source": "ats_json:ATS-003",
+        "method": "structured_field"
+      }
+    ],
+    "overall_confidence": 0.893
+  }
+]

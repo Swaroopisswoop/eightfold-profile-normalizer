@@ -1,0 +1,7 @@
+{
+  "source_priority": ["ats_json", "resume"],
+  "field_priority_overrides": {},
+  "agreement_bonus": 0.10,
+  "fuzzy_name_threshold": 0.88,
+  "fuzzy_company_threshold": 0.80
+}

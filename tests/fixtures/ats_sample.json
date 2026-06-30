@@ -1,0 +1,126 @@
+{
+  "ats_version": "2.4.1",
+  "export_ts": "2024-06-15T10:32:00Z",
+  "candidates": [
+    {
+      "candidate_uid": "ATS-001",
+      "cand_full_nm": "Priya Sharma",
+      "current_headline": "Senior Software Engineer | Python & Cloud",
+      "contact": {
+        "primary_email": "priya.sharma@example.com",
+        "mobile_number": "+91-98765-43210",
+        "location_city": "Bangalore",
+        "location_region": "Karnataka",
+        "location_country": "India",
+        "linkedin_url": "https://linkedin.com/in/priya-sharma",
+        "github_handle": "priyasharma"
+      },
+      "tech_competencies": ["Python", "AWS", "Docker", "PostgreSQL", "FastAPI", "Kubernetes"],
+      "work_history": [
+        {
+          "employer": "Infosys Ltd",
+          "job_title": "Senior Software Engineer",
+          "start_dt": "2020-03",
+          "end_dt": "present",
+          "role_summary": "Led backend services migration to microservices on AWS."
+        },
+        {
+          "employer": "Wipro Technologies",
+          "job_title": "Software Engineer",
+          "start_dt": "2017-07",
+          "end_dt": "2020-02",
+          "role_summary": "Developed REST APIs and maintained CI/CD pipelines."
+        }
+      ],
+      "academic_records": [
+        {
+          "institution_nm": "Indian Institute of Technology Bombay",
+          "degree_type": "B.Tech",
+          "study_field": "Computer Science",
+          "graduation_yr": 2017
+        }
+      ]
+    },
+    {
+      "candidate_uid": "ATS-002",
+      "cand_full_nm": "Marcus Johnson",
+      "current_headline": "Data Scientist | ML & NLP",
+      "contact": {
+        "primary_email": "m.johnson@techcorp.io",
+        "mobile_number": "+1-415-555-0198",
+        "location_city": "San Francisco",
+        "location_region": "California",
+        "location_country": "USA",
+        "linkedin_url": "https://linkedin.com/in/marcusjohnson",
+        "github_handle": "mjohnson-ds"
+      },
+      "tech_competencies": ["Python", "Machine Learning", "SQL", "Docker", "AWS"],
+      "work_history": [
+        {
+          "employer": "DataStream Inc",
+          "job_title": "Senior Data Scientist",
+          "start_dt": "2021-09",
+          "end_dt": "present",
+          "role_summary": "Built NLP pipelines for contract analysis serving 200+ enterprise clients."
+        },
+        {
+          "employer": "AnalyticsHub",
+          "job_title": "Data Analyst",
+          "start_dt": "2019-01",
+          "end_dt": "2021-08",
+          "role_summary": "Created dashboards and automated reporting for sales forecasting."
+        }
+      ],
+      "academic_records": [
+        {
+          "institution_nm": "University of California, Berkeley",
+          "degree_type": "M.S.",
+          "study_field": "Statistics",
+          "graduation_yr": 2018
+        },
+        {
+          "institution_nm": "University of Michigan",
+          "degree_type": "B.S.",
+          "study_field": "Mathematics",
+          "graduation_yr": 2016
+        }
+      ]
+    },
+    {
+      "candidate_uid": "ATS-003",
+      "cand_full_nm": "Jordan Lee",
+      "contact": {
+        "primary_email": "jordan.lee@devmail.net",
+        "mobile_number": "9988-CALL-ME-NOW-PLEASE",
+        "location_city": "Austin",
+        "location_region": "TX",
+        "location_country": "US"
+      },
+      "tech_competencies": ["React", "TypeScript", "nodejs", "GraphQL"],
+      "work_history": [
+        {
+          "employer": "StartupXYZ",
+          "job_title": "Frontend Engineer",
+          "start_dt": "May 2021",
+          "end_dt": "present",
+          "role_summary": "Built React component library used across 4 product lines."
+        },
+        {
+          "employer": "Freelance",
+          "job_title": "Web Developer",
+          "start_dt": "2019-06",
+          "end_dt": "2021-04",
+          "role_summary": null
+        }
+      ],
+      "academic_records": [
+        {
+          "institution_nm": "UT Austin",
+          "degree_type": "B.S.",
+          "study_field": "Information Systems",
+          "graduation_yr": 2019
+        }
+      ]
+    }
+  ]
+}

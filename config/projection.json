@@ -1,0 +1,18 @@
+{
+  "fields": [
+    { "output_key": "candidate_id",     "from": "candidate_id",     "missing": "error" },
+    { "output_key": "full_name",         "from": "full_name",         "missing": "null"  },
+    { "output_key": "emails",            "from": "emails",            "missing": "null"  },
+    { "output_key": "phones",            "from": "phones",            "missing": "null"  },
+    { "output_key": "location",          "from": "location",          "missing": "null"  },
+    { "output_key": "links",             "from": "links",             "missing": "null"  },
+    { "output_key": "headline",          "from": "headline",          "missing": "omit"  },
+    { "output_key": "years_experience",  "from": "years_experience",  "missing": "null",  "round_digits": 1 },
+    { "output_key": "skills",            "from": "skills",            "missing": "null",  "min_confidence": 0.6 },
+    { "output_key": "experience",        "from": "experience",        "missing": "null"  },
+    { "output_key": "education",         "from": "education",         "missing": "null"  }
+  ],
+  "include_provenance": true,
+  "include_overall_confidence": true,
+  "default_missing": "null"
+}

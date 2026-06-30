@@ -1,0 +1,136 @@
+[
+  {
+    "id": "ATS-001",
+    "name": "Priya Sharma",
+    "email": [
+      "priya.sharma@example.com"
+    ],
+    "top_skills": [
+      {
+        "name": "Python",
+        "confidence": 0.95,
+        "sources": [
+          "ats_json:ATS-001",
+          "resume:resume_sample.txt"
+        ]
+      },
+      {
+        "name": "AWS",
+        "confidence": 0.95,
+        "sources": [
+          "ats_json:ATS-001",
+          "resume:resume_sample.txt"
+        ]
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.95,
+        "sources": [
+          "ats_json:ATS-001",
+          "resume:resume_sample.txt"
+        ]
+      },
+      {
+        "name": "PostgreSQL",
+        "confidence": 0.95,
+        "sources": [
+          "ats_json:ATS-001",
+          "resume:resume_sample.txt"
+        ]
+      },
+      {
+        "name": "FastAPI",
+        "confidence": 0.95,
+        "sources": [
+          "ats_json:ATS-001",
+          "resume:resume_sample.txt"
+        ]
+      },
+      {
+        "name": "Kubernetes",
+        "confidence": 0.95,
+        "sources": [
+          "ats_json:ATS-001",
+          "resume:resume_sample.txt"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Infosys Ltd",
+        "title": "Senior Software Engineer",
+        "start": "2020-03",
+        "end": "present",
+        "summary": "Led backend services migration to microservices on AWS."
+      },
+      {
+        "company": "Wipro Technologies",
+        "title": "Software Engineer",
+        "start": "2017-07",
+        "end": "2020-02",
+        "summary": "Developed REST APIs and maintained CI/CD pipelines."
+      }
+    ],
+    "location": {
+      "city": "Bangalore",
+      "region": "Karnataka",
+      "country": "IN"
+    }
+  },
+  {
+    "id": "ATS-002",
+    "name": "Marcus Johnson",
+    "email": [
+      "m.johnson@techcorp.io"
+    ],
+    "experience": [
+      {
+        "company": "DataStream Inc",
+        "title": "Senior Data Scientist",
+        "start": "2021-09",
+        "end": "present",
+        "summary": "Built NLP pipelines for contract analysis serving 200+ enterprise clients."
+      },
+      {
+        "company": "AnalyticsHub",
+        "title": "Data Analyst",
+        "start": "2019-01",
+        "end": "2021-08",
+        "summary": "Created dashboards and automated reporting for sales forecasting."
+      }
+    ],
+    "location": {
+      "city": "San Francisco",
+      "region": "California",
+      "country": "US"
+    }
+  },
+  {
+    "id": "ATS-003",
+    "name": "Jordan Lee",
+    "email": [
+      "jordan.lee@devmail.net"
+    ],
+    "experience": [
+      {
+        "company": "StartupXYZ",
+        "title": "Frontend Engineer",
+        "start": "2021-05",
+        "end": "present",
+        "summary": "Built React component library used across 4 product lines."
+      },
+      {
+        "company": "Freelance",
+        "title": "Web Developer",
+        "start": "2019-06",
+        "end": "2021-04",
+        "summary": null
+      }
+    ],
+    "location": {
+      "city": "Austin",
+      "region": "TX",
+      "country": "US"
+    }
+  }
+]

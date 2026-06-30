@@ -1,0 +1,26 @@
+Priya Sharma
+priya.sharma@example.com  |  +91 98765 43210  |  Bangalore, Karnataka, India
+linkedin.com/in/priya-sharma  |  github.com/priyasharma
+
+EXPERIENCE
+
+Senior Software Engineer — Infosys Ltd
+Mar 2020 – Present
+• Led backend migration from monolith to microservices on AWS, cutting deploy
+  time by 40%.
+• Managed Kubernetes clusters and Docker containers; wrote Ansible playbooks
+  for configuration management across 40+ servers.
+
+Software Engineer — Wipro Technologies
+Jul 2017 – Feb 2020
+• Built Python/FastAPI services backed by PostgreSQL; owned schema migrations.
+• Maintained CI/CD pipelines in Jenkins; introduced Git branching standards
+  adopted across a 12-person team.
+
+EDUCATION
+
+Indian Institute of Technology Bombay
+B.Tech in Computer Science, 2017
+
+SKILLS
+Python, AWS, Docker, PostgreSQL, FastAPI, Kubernetes, Terraform, Splunk
